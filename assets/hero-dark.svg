@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="900" height="248" role="img" aria-label="Muneeb Ahmed: Production AI Systems and Sovereign Infrastructure">
+  <defs>
+    <pattern id="dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#222227" />
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="246" rx="14" fill="#101012" stroke="#26262c" stroke-width="1.2" />
+  <rect x="2" y="2" width="896" height="244" rx="13" fill="url(#dots-dark)" />
+
+  <circle cx="38" cy="36" r="4" fill="#e87758" />
+  <text x="50" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#f1f0ec">MUNEEB AHMED</text>
+  <text x="164" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#8d8c94">/ PRODUCTION AI SYSTEMS &amp; SOVEREIGN INFRASTRUCTURE</text>
+  <text x="868" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#e87758">mneeb.com</text>
+
+  <text x="32" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#f1f0ec">From bare-metal GPUs to production AI agents.</text>
+  <text x="32" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#cbc9c3">I cut runaway AI bills, build private office AI hardware, and ship sandboxed enterprise agents.</text>
+
+  <g>
+    <rect x="32" y="138" width="200" height="82" rx="10" fill="#17171a" stroke="#26262c" stroke-width="1.2" />
+    <text x="48" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#4ade80">24x cheaper</text>
+    <text x="48" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f0ec">EU cloud inference routing</text>
+    <text x="48" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8d8c94">96% monthly bill cut</text>
+  </g>
+
+  <g>
+    <rect x="244" y="138" width="200" height="82" rx="10" fill="#17171a" stroke="#26262c" stroke-width="1.2" />
+    <text x="260" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#e87758">633 tok/s</text>
+    <text x="260" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f0ec">Dual Blackwell office AI</text>
+    <text x="260" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8d8c94">0.03s start, 175 users</text>
+  </g>
+
+  <g>
+    <rect x="456" y="138" width="200" height="82" rx="10" fill="#17171a" stroke="#26262c" stroke-width="1.2" />
+    <text x="472" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#60a5fa">600+ tools</text>
+    <text x="472" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f0ec">Sandboxed enterprise MCP</text>
+    <text x="472" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8d8c94">OS sandbox + judge evals</text>
+  </g>
+
+  <g>
+    <rect x="668" y="138" width="200" height="82" rx="10" fill="#17171a" stroke="#26262c" stroke-width="1.2" />
+    <text x="684" y="169" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#f1f0ec">539 files</text>
+    <text x="684" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f0ec">Air-gapped USB appliance</text>
+    <text x="684" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8d8c94">SHA-256 verified, offline</text>
+  </g>
+</svg>
