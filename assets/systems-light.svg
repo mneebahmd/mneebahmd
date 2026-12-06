@@ -1,107 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 262" width="900" height="262" role="img" aria-label="Private Office AI in Europe and Automated Daily Operations in the United States">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-label="AI Operations Platform in the United States and Private Office AI in Europe">
   <defs>
     <pattern id="sys-dots-light" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="10" cy="10" r="0.9" fill="#e4e1d8" />
     </pattern>
   </defs>
 
-  <!-- LEFT PANEL: Private Office AI (Europe) -->
-  <rect x="1" y="1" width="440" height="260" rx="16" fill="#fbfaf7" stroke="#e7e4dc" stroke-width="1.2" />
-  <rect x="2" y="2" width="438" height="258" rx="15" fill="url(#sys-dots-light)" />
+  <!-- LEFT PANEL: AI Operations Platform (United States) -->
+  <rect x="1" y="1" width="440" height="262" rx="16" fill="#fbfaf7" stroke="#e7e4dc" stroke-width="1.2" />
+  <rect x="2" y="2" width="438" height="260" rx="15" fill="url(#sys-dots-light)" />
 
-  <rect x="20" y="18" width="118" height="22" rx="11" fill="#f4d576" fill-opacity="0.45" />
-  <text x="79" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#9e7200">EUROPE / NORDICS</text>
-  <text x="420" y="33" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#161618">Private Office AI</text>
+  <rect x="20" y="18" width="106" height="22" rx="11" fill="#fef4d6" />
+  <text x="73" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#9a6e00">UNITED STATES</text>
+  <text x="420" y="33" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#161618">AI Operations Platform</text>
+
+  <!-- Top Flow: AI Worker -> Locked Wall -> 1-Click Approval -> Verified Math -->
+  <rect x="20" y="54" width="112" height="94" rx="10" fill="#ffffff" stroke="#161618" stroke-width="1.3" />
+  <text x="76" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161618">AI Worker</text>
+  <text x="76" y="107" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">Zero passwords</text>
+  <text x="76" y="121" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">inside box</text>
+
+  <line x1="148" y1="50" x2="148" y2="152" stroke="#e8c456" stroke-width="2" stroke-dasharray="4 3" />
+  <line x1="132" y1="101" x2="159" y2="101" stroke="#161618" stroke-width="1.3" />
+  <polygon points="158,97 165,101 158,105" fill="#161618" />
+
+  <rect x="166" y="54" width="114" height="94" rx="10" fill="#fef4d6" stroke="#b46d04" stroke-width="1.2" />
+  <text x="223" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161618">1-Click Approve</text>
+  <text x="223" y="107" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">Keys &amp; writes</text>
+  <text x="223" y="121" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">stay guarded</text>
+
+  <line x1="280" y1="101" x2="300" y2="101" stroke="#161618" stroke-width="1.3" />
+  <polygon points="299,97 306,101 299,105" fill="#161618" />
+
+  <rect x="307" y="54" width="113" height="94" rx="10" fill="#e8f5ee" stroke="#18794e" stroke-width="1.2" />
+  <text x="363" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18794e">Verified Math</text>
+  <text x="363" y="107" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#161618">&gt;90% accuracy</text>
+  <text x="363" y="121" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#161618">-70% API cost ✓</text>
+
+  <!-- Bottom Strip: ~196 Accounts & 600+ Actions -->
+  <rect x="20" y="168" width="400" height="74" rx="10" fill="#ffffff" stroke="#e7e4dc" stroke-width="1.2" />
+  <text x="36" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#2563eb">~196 Accounts · 600+ Live Actions</text>
+  <text x="404" y="189" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#7c7971">80% launch QA auto</text>
+
+  <rect x="36" y="200" width="84" height="29" rx="6" fill="#eff6ff" />
+  <text x="78" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#161618">Live CRM</text>
+
+  <rect x="130" y="200" width="84" height="29" rx="6" fill="#e8f5ee" />
+  <text x="172" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#18794e">$0 Maps</text>
+
+  <rect x="224" y="200" width="84" height="29" rx="6" fill="#f3f1eb" />
+  <text x="266" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#161618">Ad Hub</text>
+
+  <rect x="318" y="200" width="86" height="29" rx="6" fill="#fef4d6" />
+  <text x="361" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#9a6e00">AI Brains</text>
+
+  <!-- RIGHT PANEL: Private Office AI (Europe / Nordics) -->
+  <rect x="459" y="1" width="440" height="262" rx="16" fill="#fbfaf7" stroke="#e7e4dc" stroke-width="1.2" />
+  <rect x="460" y="2" width="438" height="260" rx="15" fill="url(#sys-dots-light)" />
+
+  <rect x="478" y="18" width="118" height="22" rx="11" fill="#fef4d6" />
+  <text x="537" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#9a6e00">EUROPE / NORDICS</text>
+  <text x="878" y="33" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#161618">Private Office AI</text>
 
   <!-- Top Left: Office Server -->
-  <rect x="20" y="54" width="194" height="100" rx="10" fill="#161618" />
-  <text x="34" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ffffff">Office AI Server</text>
-  <circle cx="198" cy="71" r="3.5" fill="#4ade80" />
-  <rect x="34" y="85" width="166" height="20" rx="5" fill="#26262c" />
-  <circle cx="44" cy="95" r="2.5" fill="#4ade80" />
-  <text x="54" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#e7e4dc">Zero cloud upload</text>
-  <rect x="34" y="110" width="166" height="20" rx="5" fill="#26262c" />
-  <circle cx="44" cy="120" r="2.5" fill="#f4d576" />
-  <text x="54" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#e7e4dc">100% inside your office</text>
-  <rect x="34" y="135" width="166" height="14" rx="4" fill="#4ade80" fill-opacity="0.15" />
-  <text x="117" y="145" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#4ade80">0.03s start · 175 users ✓</text>
+  <rect x="478" y="54" width="194" height="102" rx="10" fill="#161618" />
+  <text x="492" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ffffff">Office AI Server</text>
+  <circle cx="656" cy="71" r="3.5" fill="#4ade80" />
+  <rect x="492" y="86" width="166" height="20" rx="5" fill="#26262c" />
+  <circle cx="502" cy="96" r="2.5" fill="#4ade80" />
+  <text x="512" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#e7e4dc">Zero cloud upload</text>
+  <rect x="492" y="111" width="166" height="20" rx="5" fill="#26262c" />
+  <circle cx="502" cy="121" r="2.5" fill="#f4d576" />
+  <text x="512" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#e7e4dc">100% inside your office</text>
+  <rect x="492" y="136" width="166" height="14" rx="4" fill="#4ade80" fill-opacity="0.15" />
+  <text x="575" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#4ade80">0.03s start · 175 users ✓</text>
 
   <!-- Top Right: EU Smart Router -->
-  <rect x="226" y="54" width="194" height="100" rx="10" fill="#ffffff" stroke="#e7e4dc" stroke-width="1.2" />
-  <text x="240" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161618">Monthly AI Bill</text>
-  <rect x="380" y="63" width="28" height="16" rx="4" fill="#eff6ff" />
-  <text x="394" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#2563eb">EU</text>
+  <rect x="684" y="54" width="194" height="102" rx="10" fill="#ffffff" stroke="#e7e4dc" stroke-width="1.2" />
+  <text x="698" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161618">Monthly AI Bill</text>
+  <rect x="838" y="63" width="28" height="16" rx="4" fill="#eff6ff" />
+  <text x="852" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#2563eb">EU</text>
 
-  <text x="240" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">Default cloud spend</text>
-  <rect x="240" y="102" width="166" height="12" rx="3.5" fill="#e5be57" />
+  <text x="698" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">Default cloud spend</text>
+  <rect x="698" y="103" width="166" height="12" rx="3.5" fill="#e8c456" />
 
-  <text x="240" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#161618">Smart routing</text>
-  <rect x="240" y="136" width="14" height="12" rx="3.5" fill="#18794e" />
-  <text x="262" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#18794e">24x lower bill</text>
+  <text x="698" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#161618">Smart routing</text>
+  <rect x="698" y="137" width="14" height="12" rx="3.5" fill="#18794e" />
+  <text x="720" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#18794e">24x lower bill</text>
 
   <!-- Bottom Strip: Offline USB + SSO -->
-  <rect x="20" y="166" width="400" height="74" rx="10" fill="#ffffff" stroke="#e7e4dc" stroke-width="1.2" />
-  <rect x="32" y="185" width="18" height="36" rx="3.5" fill="#e7e4dc" stroke="#161618" stroke-width="1.1" />
-  <rect x="37" y="193" width="5" height="5" fill="#161618" />
-  <rect x="37" y="208" width="5" height="5" fill="#161618" />
-  <rect x="49" y="178" width="122" height="50" rx="8" fill="#161618" />
-  <text x="110" y="200" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">1 Offline USB</text>
-  <text x="110" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#f4d576">Wi-Fi unplugged</text>
+  <rect x="478" y="168" width="400" height="74" rx="10" fill="#ffffff" stroke="#e7e4dc" stroke-width="1.2" />
+  <rect x="490" y="187" width="18" height="36" rx="3.5" fill="#e7e4dc" stroke="#161618" stroke-width="1.1" />
+  <rect x="495" y="195" width="5" height="5" fill="#161618" />
+  <rect x="495" y="210" width="5" height="5" fill="#161618" />
+  <rect x="507" y="180" width="122" height="50" rx="8" fill="#161618" />
+  <text x="568" y="202" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">1 Offline USB</text>
+  <text x="568" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#f4d576">Wi-Fi unplugged</text>
 
-  <line x1="178" y1="203" x2="198" y2="203" stroke="#161618" stroke-width="1.3" />
-  <polygon points="197,199 204,203 197,207" fill="#161618" />
+  <line x1="636" y1="205" x2="656" y2="205" stroke="#161618" stroke-width="1.3" />
+  <polygon points="655,201 662,205 655,209" fill="#161618" />
 
-  <rect x="210" y="178" width="196" height="22" rx="6" fill="#e8f5ee" />
-  <text x="308" y="193" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#18794e">539 files verified ✓</text>
+  <rect x="668" y="180" width="196" height="22" rx="6" fill="#e8f5ee" />
+  <text x="766" y="195" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#18794e">539 files verified ✓</text>
 
-  <rect x="210" y="206" width="196" height="22" rx="6" fill="#eff6ff" />
-  <text x="308" y="221" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#2563eb">Microsoft &amp; Google login</text>
-
-  <!-- RIGHT PANEL: Automated Operations (United States) -->
-  <rect x="459" y="1" width="440" height="260" rx="16" fill="#fbfaf7" stroke="#e7e4dc" stroke-width="1.2" />
-  <rect x="460" y="2" width="438" height="258" rx="15" fill="url(#sys-dots-light)" />
-
-  <rect x="478" y="18" width="106" height="22" rx="11" fill="#f4d576" fill-opacity="0.45" />
-  <text x="531" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#9e7200">UNITED STATES</text>
-  <text x="878" y="33" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#161618">Automated Operations</text>
-
-  <!-- Top Flow: AI Worker -> Locked Wall -> Gatekeeper -> Auto Checker -->
-  <rect x="478" y="54" width="112" height="92" rx="10" fill="#ffffff" stroke="#161618" stroke-width="1.3" />
-  <text x="534" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161618">AI Worker</text>
-  <text x="534" y="107" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">Zero passwords</text>
-  <text x="534" y="121" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">inside box</text>
-
-  <line x1="606" y1="50" x2="606" y2="152" stroke="#c99a2e" stroke-width="2" stroke-dasharray="4 3" />
-  <line x1="590" y1="100" x2="617" y2="100" stroke="#161618" stroke-width="1.3" />
-  <polygon points="616,96 623,100 616,104" fill="#161618" />
-
-  <rect x="624" y="54" width="114" height="92" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.2" />
-  <text x="681" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161618">Gatekeeper</text>
-  <text x="681" y="107" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">Keys &amp; rules</text>
-  <text x="681" y="121" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">stay locked</text>
-
-  <line x1="738" y1="100" x2="758" y2="100" stroke="#161618" stroke-width="1.3" />
-  <polygon points="757,96 764,100 757,104" fill="#161618" />
-
-  <rect x="765" y="54" width="113" height="92" rx="10" fill="#e8f5ee" stroke="#18794e" stroke-width="1.2" />
-  <text x="821" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18794e">Auto Checker</text>
-  <text x="821" y="107" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#161618">Verifies KPIs</text>
-  <text x="821" y="121" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#161618">&amp; math ✓</text>
-
-  <!-- Bottom Strip: 600+ Connected Actions -->
-  <rect x="478" y="166" width="400" height="74" rx="10" fill="#ffffff" stroke="#e7e4dc" stroke-width="1.2" />
-  <text x="494" y="187" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#2563eb">600+ Connected Actions</text>
-  <text x="862" y="187" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#7c7971">Memory: Slack · Meetings · Drive</text>
-
-  <rect x="494" y="198" width="84" height="29" rx="6" fill="#eff6ff" />
-  <text x="536" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161618">CRM Sync</text>
-
-  <rect x="588" y="198" width="84" height="29" rx="6" fill="#f3f1eb" />
-  <text x="630" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#161618">Ad Alerts</text>
-
-  <rect x="682" y="198" width="84" height="29" rx="6" fill="#e8f5ee" />
-  <text x="724" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#18794e">Reports</text>
-
-  <rect x="776" y="198" width="86" height="29" rx="6" fill="#f4d576" fill-opacity="0.38" />
-  <text x="819" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#9e7200">QA Audits</text>
+  <rect x="668" y="208" width="196" height="22" rx="6" fill="#eff6ff" />
+  <text x="766" y="223" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#2563eb">Microsoft &amp; Google login</text>
 </svg>
