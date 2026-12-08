@@ -9,9 +9,8 @@
   <rect x="1" y="1" width="440" height="262" rx="16" fill="#fbfaf7" stroke="#e7e4dc" stroke-width="1.2" />
   <rect x="2" y="2" width="438" height="260" rx="15" fill="url(#sys-dots-light)" />
 
-  <rect x="20" y="18" width="106" height="22" rx="11" fill="#fef4d6" />
-  <text x="73" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#9a6e00">UNITED STATES</text>
-  <text x="420" y="33" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#161618">AI Operations Platform</text>
+  <text x="22" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.3" fill="#161618">AI Operations Platform</text>
+  <text x="418" y="33" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#7c7971">United States</text>
 
   <!-- Main Visual Stage: Sheets -> AI CRM Hub (from mneeb.com) -->
   <rect x="20" y="50" width="400" height="142" rx="12" fill="#ffffff" stroke="#e7e4dc" stroke-width="1.2" />
@@ -41,7 +40,7 @@
     <!-- Center AI CRM Core -->
     <g transform="translate(174, 41)">
       <rect width="76" height="38" rx="10" fill="#161618" stroke="#f4d576" stroke-width="1.6" />
-      <text x="38" y="25.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#f1f0ec">AI CRM</text>
+      <text x="38" y="25" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.3" fill="#f1f0ec">AI CRM</text>
     </g>
 
     <!-- 1. Slack -->
@@ -128,27 +127,26 @@
     </g>
   </g>
 
-  <!-- Bottom Metrics Strip -->
-  <rect x="20" y="202" width="400" height="40" rx="10" fill="#ffffff" stroke="#e7e4dc" stroke-width="1.2" />
-  <rect x="30" y="210" width="90" height="24" rx="6" fill="#e8f5ee" />
-  <text x="75" y="225.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#18794e">1,000+ hrs</text>
+  <!-- Bottom Hairline Metrics Strip -->
+  <line x1="20" y1="204" x2="420" y2="204" stroke="#e7e4dc" stroke-width="1" />
+  <text x="30" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18794e">1,000+ hrs</text>
+  <text x="30" y="241" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">saved</text>
+  <line x1="118" y1="212" x2="118" y2="244" stroke="#e7e4dc" stroke-width="1" />
+  <text x="132" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#9a6e00">$5k+/mo</text>
+  <text x="132" y="241" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">costs cut</text>
+  <line x1="220" y1="212" x2="220" y2="244" stroke="#e7e4dc" stroke-width="1" />
+  <text x="234" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161618">~196</text>
+  <text x="234" y="241" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">accounts</text>
+  <line x1="312" y1="212" x2="312" y2="244" stroke="#e7e4dc" stroke-width="1" />
+  <text x="326" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161618">600+</text>
+  <text x="326" y="241" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">live actions</text>
 
-  <rect x="127" y="210" width="94" height="24" rx="6" fill="#fef4d6" />
-  <text x="174" y="225.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#9a6e00">$5k+/mo cut</text>
-
-  <rect x="228" y="210" width="92" height="24" rx="6" fill="#eff6ff" />
-  <text x="274" y="225.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#2563eb">~196 clients</text>
-
-  <rect x="327" y="210" width="83" height="24" rx="6" fill="#f3f1eb" />
-  <text x="368.5" y="225.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#3f3e3a">600+ tools</text>
-
-  <!-- RIGHT PANEL: Private Office AI (Europe / Nordics) -->
+  <!-- RIGHT PANEL: Private Office AI (Europe) -->
   <rect x="459" y="1" width="440" height="262" rx="16" fill="#fbfaf7" stroke="#e7e4dc" stroke-width="1.2" />
   <rect x="460" y="2" width="438" height="260" rx="15" fill="url(#sys-dots-light)" />
 
-  <rect x="478" y="18" width="118" height="22" rx="11" fill="#fef4d6" />
-  <text x="537" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#9a6e00">EUROPE / NORDICS</text>
-  <text x="878" y="33" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#161618">Private Office AI</text>
+  <text x="478" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.3" fill="#161618">Private Office AI</text>
+  <text x="878" y="33" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#7c7971">Europe</text>
 
   <!-- Top Left: Office Server -->
   <rect x="478" y="50" width="194" height="106" rx="10" fill="#161618" />
@@ -161,13 +159,13 @@
   <circle cx="502" cy="119" r="2.5" fill="#f4d576" />
   <text x="512" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#e7e4dc">100% inside your office</text>
   <rect x="492" y="135" width="166" height="14" rx="4" fill="#4ade80" fill-opacity="0.15" />
-  <text x="575" y="145" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#4ade80">0.03s start · 175 users ✓</text>
+  <text x="575" y="145" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#4ade80">0.03s start · 175 users</text>
 
   <!-- Top Right: EU Smart Router -->
   <rect x="684" y="50" width="194" height="106" rx="10" fill="#ffffff" stroke="#e7e4dc" stroke-width="1.2" />
   <text x="698" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#161618">Monthly AI Bill</text>
   <rect x="838" y="60" width="28" height="16" rx="4" fill="#eff6ff" />
-  <text x="852" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#2563eb">EU</text>
+  <text x="852" y="71" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#2563eb">EU</text>
 
   <text x="698" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#7c7971">Default cloud spend</text>
   <rect x="698" y="101" width="166" height="12" rx="3.5" fill="#e8c456" />

@@ -3,24 +3,25 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Muneeb Ahmed: AI that cuts bills, stays private, and runs daily work" src="./assets/hero-light.svg" width="100%" />
+      <img alt="Don't read a resume. Explore the work. Muneeb Ahmed" src="./assets/hero-light.svg" width="100%" />
     </picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://mneeb.com"><strong>mneeb.com</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://mneeb.com/work/ai-operations-platform">Build History</a> &nbsp;&middot;&nbsp;
+  <a href="https://mneeb.com/about">About</a> &nbsp;&middot;&nbsp;
+  <a href="https://mneeb.com/essays">Writing</a> &nbsp;&middot;&nbsp;
   <a href="https://mneeb.com/benchmarks">Numbers</a> &nbsp;&middot;&nbsp;
   <a href="https://mneeb.com/work">Past Work</a> &nbsp;&middot;&nbsp;
   <a href="https://www.linkedin.com/in/mneebahmd/">LinkedIn</a> &nbsp;&middot;&nbsp;
   <a href="https://x.com/mneebahmd">X</a> &nbsp;&middot;&nbsp;
-  <a href="mailto:muneeb.aidev@gmail.com">muneeb.aidev@gmail.com</a>
+  <a href="mailto:contact@mneeb.com">contact@mneeb.com</a>
 </p>
 
 ---
 
-Most AI looks impressive in a Friday demo and breaks on Monday morning. I build the quiet systems underneath so AI lowers your monthly bills, keeps company data inside your building, and handles repetitive team work reliably.
+Most AI looks good in a Friday demo and breaks on Monday morning. I build the systems underneath so AI lowers monthly bills, keeps company data inside your building, and runs daily operations reliably.
 
 ### What I Build
 
@@ -29,7 +30,7 @@ Most AI looks impressive in a Friday demo and breaks on Monday morning. I build 
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/systems-light.svg" />
-      <img alt="AI Operations Platform for the US and Private Office AI for Europe" src="./assets/systems-light.svg" width="100%" />
+      <img alt="AI Operations Platform for US teams and Private Office AI for Europe" src="./assets/systems-light.svg" width="100%" />
     </picture>
   </a>
 </p>
@@ -58,12 +59,13 @@ Most AI looks impressive in a Friday demo and breaks on Monday morning. I build 
 
 </details>
 
-### Case Studies &amp; Build History
+### Case Studies &amp; Writing
 
-Client codebases stay private. Full architecture stories and verified numbers live on [mneeb.com](https://mneeb.com).
+Client codebases stay private. Full architecture notes, incident postmortems, and verified numbers live on [mneeb.com](https://mneeb.com).
 
 | Story | Summary |
 |---|---|
+| [A cryptominer hid as [kworker/0:1H] inside our Redis container](https://mneeb.com/essays/redis-cryptominer-postmortem) | Security postmortem: catching fake kernel-thread XMRig payloads, sweeping a 13-day persistence binary (`100%` SHA-256 match), and locking down internal ports. |
 | [From manual sheets to AI ops across ~196 accounts](https://mneeb.com/work/ai-operations-platform) | Phase-by-phase build history: 1,000+ hours saved, $5,000+/mo removed, 80% launch QA automated, Code Mode, and Personal Brains. |
 | [Cut an AI bill by 96%](https://mneeb.com/essays/24x-inference-cost-cut) | How routing routine steps away from expensive models cut monthly spend 24x without losing quality. |
 | [Private AI in your own office](https://mneeb.com/essays/blackwell-633-tps) | How fixing hidden hardware bottlenecks delivered 0.03s responses for 175 concurrent team members. |
@@ -81,7 +83,7 @@ Available for 2 to 6 week fixed-scope engagements and select founding or lead ro
 ---
 
 <p align="center">
-  <a href="mailto:muneeb.aidev@gmail.com"><strong>muneeb.aidev@gmail.com</strong></a> &nbsp;&middot;&nbsp;
+  <a href="mailto:contact@mneeb.com"><strong>contact@mneeb.com</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://mneeb.com">mneeb.com</a> &nbsp;&middot;&nbsp;
   <a href="https://www.linkedin.com/in/mneebahmd/">LinkedIn</a> &nbsp;&middot;&nbsp;
   <a href="https://x.com/mneebahmd">X</a>
