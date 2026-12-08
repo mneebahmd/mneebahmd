@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Don't read a resume. Explore the work. Muneeb Ahmed" src="./assets/hero-light.svg" width="100%" />
+      <img alt="Building AI that actually cuts costs and works reliably for daily tasks." src="./assets/hero-light.svg" width="100%" />
     </picture>
   </a>
 </p>
