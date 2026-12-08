@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://mneeb.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Building AI that actually cuts costs and works reliably for daily tasks." src="./assets/hero-light.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.gif" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.gif" />
+      <img alt="Building AI that actually cuts costs and works reliably for daily tasks." src="./assets/hero-light.gif" width="100%" />
     </picture>
   </a>
 </p>
